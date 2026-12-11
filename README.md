@@ -18,7 +18,6 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Windows'ta `calistir.bat` dosyası da kullanılabilir.
 
 ## Kontroller
 
