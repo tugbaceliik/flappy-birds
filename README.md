@@ -1,4 +1,4 @@
-# Arkadaşlı Flappy
+#  Flappy Birds
 
 Python ve **pygame** ile yaptığım, Flappy Bird tarzı bir oyun. Karakterler arkadaşlarımın adını taşıyor ve her biri farklı renkte bir kuş. Arka plandaki binaların üstünde okuldaki yerlerin adı yazıyor (Yemekhane, Kütüphane, Cadde54, Mavi Durak, Luna, Lost).
 
