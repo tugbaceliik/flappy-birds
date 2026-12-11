@@ -1,55 +1,43 @@
-#  Flappy Birds
 
-Python ve **pygame** ile yaptığım, Flappy Bird tarzı bir oyun. Karakterler arkadaşlarımın adını taşıyor ve her biri farklı renkte bir kuş. Arka plandaki binaların üstünde okuldaki yerlerin adı yazıyor (Yemekhane, Kütüphane, Cadde54, Mavi Durak, Luna, Lost).
+# Flappy Birds 🐦
 
-## Ne yapar?
+Python ve **Pygame** kullanarak geliştirdiğim bir bilgisayar oyunu. Oyunda farklı karakterler arasından seçim yapılabilir, engellerden geçerek puan kazanılabilir. Skor ve rekor sistemi, duraklatma, yeniden başlatma ve oyun sırasında karakter değiştirme özellikleri bulunur. Rekor kırıldığında ise konfeti efekti görüntülenir.
 
-- Başlangıçta oklarla bir arkadaş (karakter) seçilir.
-- Ekrana tıklayarak ya da boşluk tuşuyla kuş zıplatılır, borulara çarpmadan geçilir. Her boru 1 puan.
-- Oyun duraklatılabilir, baştan başlatılabilir, oyun ortasında karakter değiştirilebilir. Duraklatmadan devam ederken 3 saniyelik geri sayım olur.
-- Kaybedince kuş aşağı düşer, sonra skor ve "Tekrar oyna" butonu çıkar.
-- Rekor kırılınca ekranda konfeti patlar.
+## Nasıl Oynanır?
 
-## Nasıl çalıştırılır?
+**Windows (.exe):**
 
-Bilgisayarda **Python 3.10 veya üstü** kurulu olmalı (python.org; kurulumda **Add Python to PATH** kutusunu işaretle). İlk çalıştırmada internet gerekir, çünkü `pygame-ce` kütüphanesi indirilir. ZIP olarak indirdiysen önce klasöre çıkar (sağ tık, Tümünü ayıkla).
+[Releases](https://github.com/tugbaceliik/flappy-birds/releases) sayfasından `main.exe` dosyasını indirip çalıştırabilirsiniz.
 
-**Windows:** `calistir.bat` dosyasına çift tıkla. Gerekli kütüphaneyi kendisi kurar ve oyunu açar.
+**Kaynak koddan:**
 
-**Elle çalıştırmak için** (Windows, Mac, Linux), proje klasöründe terminal açıp:
+Python 3.10 veya üzeri gereklidir.
 
-```
+```bash
 pip install -r requirements.txt
 python main.py
 ```
 
-Yönetici izni yoksa: `pip install --user pygame`
+Windows'ta `calistir.bat` dosyası da kullanılabilir.
 
 ## Kontroller
 
-| Tuş / Dokunuş | Görevi |
+| Tuş | Görev |
 |---|---|
-| Boşluk, yukarı ok, fare tıklaması | Zıpla / başlat |
-| Sağ üstteki ⏸ ya da P / Esc | Duraklat |
-| Sol / sağ ok | Karakter seç |
-| Enter | Seçimi onayla |
+| Space / ↑ / Fare | Zıplama |
+| ← / → | Karakter seçimi |
+| Enter | Seçimi onaylama |
+| P / ESC | Duraklatma |
 
-## Kod nasıl çalışıyor?
+## Kullanılan Teknolojiler
 
-Kod tek dosyada (`main.py`) ve sınıflarla düzenlendi:
+- Python
+- Pygame-CE
 
-- `Kus`: kuşun konumu, hızı, zıplaması ve çizimi. Her karede yer çekimi hızı artırır.
-- `Boru`: boruların konumu, boşluğun yeri ve çizimi. Boşluk her boruda rastgele seçilir.
-- `Bina`: arka plandaki binalar. Her 3 binadan birine yer adı yazılır.
-- `Konfeti`: rekor kırınca patlayan renkli parçacıklar.
-- `Oyun`: ana sınıf. Oyunun durumunu (`secim`, `bekle`, `oyun`, `dusme`, `bitti`, `durdu`) tutar ve her karede şu sırayı izler: girdileri al, oyunu güncelle, ekrana çiz.
+## Yapay Zekâ Kullanımı
 
-Çarpışma kontrolü için kuşun etrafında bir kare (`pygame.Rect`) var. Bu kare borunun üst ya da alt dikdörtgenine değerse kaybedilir.
+Projenin geliştirme sürecinde Claude ve ChatGPT yapay zekâ araçlarından destek aldım. Bu araçlar; kod geliştirme, kodun doğruluğunu kontrol etme, hata tespiti ve giderme, mevcut kodun iyileştirilmesi ve teknik problemlerin çözümünde yardımcı olarak kullanılmıştır. Ayrıca tasarım ve geliştirme sürecinde fikir alışverişinden yararlandım. 
 
-## Yapay zeka kullanımı
+---
 
-> Bu bölümü kendi cümlelerinle düzenle: hangi aracı, hangi iş için, nasıl kullandığını yaz.
 
-- Kullanılan araç: Claude (Anthropic)
-- Oyun fikri, karakterler, yer adları, renk ve tasarım tercihleri bana ait. Kodun yazımında ve düzenlenmesinde Claude'dan yardım aldım.
-- Yazılan kodu derste öğrendiklerimle (fonksiyonlar, listeler, sınıflar) okuyup anladım ve sunumda anlatacağım.
