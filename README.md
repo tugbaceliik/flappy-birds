@@ -28,10 +28,7 @@ python main.py
 | Enter | Seçimi onaylama |
 | P / ESC | Duraklatma |
 
-## Kullanılan Teknolojiler
 
-- Python
-- Pygame-CE
 
 ## Yapay Zekâ Kullanımı
 
